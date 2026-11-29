@@ -1,90 +1,203 @@
+<!-- ========================================= -->
+<!--             PROFILE HEADER              -->
+<!-- ========================================= -->
+
+<div align="center">
+
 # Hi, I'm Rekant Gope 👋
 
 ### Aspiring AI/ML Engineer | Python Developer | Computer Vision
 
-Building intelligent solutions through code, experimentation, and continuous learning.
+**Building Intelligence Through Code.**
 
-I'm a BCA student at Netaji Subhas University, passionate about Artificial Intelligence, Machine Learning, and Computer Vision. I enjoy developing practical applications, exploring AI technologies, and understanding the engineering behind intelligent systems.
+Artificial Intelligence • Machine Learning • Deep Learning • Computer Vision
+
+<br>
+
+<a href="https://github.com/rekant007">
+  <img src="https://komarev.com/ghpvc/?username=rekant007&label=PROFILE%20VIEWS&color=0e75b6&style=flat" alt="Profile Views"/>
+</a>
+
+</div>
 
 ---
+
+<!-- ========================================= -->
+<!--                ABOUT ME                  -->
+<!-- ========================================= -->
+
+## 👨‍💻 About Me
+
+I'm a BCA student at **Netaji Subhas University**, passionate about Artificial Intelligence, Machine Learning, and Computer Vision.
+
+- 🔭 Building practical AI/ML applications.
+- 🌱 Learning Machine Learning, Deep Learning, and Data Analysis.
+- 👁️ Interested in Computer Vision and intelligent systems.
+- 🧠 Believe in understanding concepts and learning through implementation.
+- 🎯 Working towards becoming an AI/ML Engineer.
+
+---
+
+<!-- ========================================= -->
+<!--             FEATURED PROJECTS             -->
+<!-- ========================================= -->
 
 ## 🚀 Featured Projects
 
-### 🔥 Firefighter PPE Compliance Detection
-A computer vision project focused on detecting firefighter protective equipment to support safety compliance monitoring.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Technologies:** Python · Computer Vision · Object Detection · Roboflow · React
+### 🔥 Firefighter PPE Detection
 
-[View Repository](https://github.com/rekant007/fire-fight)
+Computer vision application focused on detecting firefighter protective equipment for safety compliance monitoring.
 
-### 👤 AI Face Attendance System
-An AI-powered attendance application integrating face recognition, liveness detection, and database management.
-
-**Technologies:** Python · YuNet · SFace · MediaPipe · Supabase
-
-[View Repository](https://github.com/rekant007/Ai-face-attendance)
-
-### 🛡️ Elite BugFinder
-A cybersecurity-focused application exploring web application vulnerability detection in authorized testing environments.
-
-**Technologies:** Java · Web Security · SQL Injection · XSS
-
-[View Repository](https://github.com/rekant007/elite-bugfinder)
-
-### 🩺 AlphaRaise
-A health-focused application exploring technology-driven health monitoring solutions.
-
-**Technologies:** Application Development · Web Technologies
-
-[View Repository](https://github.com/rekant007/alpharaise)
-
----
-
-## 🧠 Technical Skills
-
-**Programming Languages**
+**Tech Stack:**
 - Python
-- Java
-- JavaScript
-
-**AI & Machine Learning**
-- NumPy
-- Pandas
-- Computer Vision
 - Object Detection
-
-**Tools & Platforms**
-- Git & GitHub
-- VS Code
 - Roboflow
+- React
+
+<a href="https://github.com/rekant007/fire-fight">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-0D6EFD?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 👤 AI Face Attendance
+
+Face recognition-based attendance system integrating liveness detection and database management.
+
+**Tech Stack:**
+- Python
+- YuNet & SFace
+- MediaPipe
 - Supabase
 
+<a href="https://github.com/rekant007/Ai-face-attendance">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-0D6EFD?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ Elite BugFinder
+
+Cybersecurity-focused application exploring web application vulnerability detection in authorized testing environments.
+
+**Tech Stack:**
+- Java
+- Web Security
+- SQL Injection
+- XSS
+
+<a href="https://github.com/rekant007/elite-bugfinder">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-0D6EFD?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🩺 AlphaRaise
+
+Health-focused application exploring technology-driven health monitoring solutions.
+
+**Focus:**
+- Application Development
+- Web Technologies
+
+<a href="https://github.com/rekant007/alpharaise">
+  <img src="https://img.shields.io/badge/VIEW_PROJECT-0D6EFD?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
+
 ---
+
+<!-- ========================================= -->
+<!--              TECH STACK                  -->
+<!-- ========================================= -->
+
+## 🧰 Tech Stack
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,js" />
+</p>
+
+### AI / ML & Data Science
+
+<p>
+<img src="https://skillicons.dev/icons?i=opencv" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Computer_Vision-0D6EFD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Object_Detection-0891B2?style=for-the-badge"/>
+</p>
+
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,supabase" />
+<img src="https://img.shields.io/badge/Roboflow-6706CE?style=for-the-badge"/>
+</p>
+
+---
+
+<!-- ========================================= -->
+<!--             CURRENT LEARNING             -->
+<!-- ========================================= -->
 
 ## 📚 Currently Learning
 
 - Machine Learning Algorithms
 - Deep Learning Fundamentals
-- Data Analysis and Visualization
+- Data Analysis & Visualization
 - Advanced Computer Vision
 - Generative AI
 
 ---
 
-## 🎯 My Approach
+<!-- ========================================= -->
+<!--               GITHUB STATS               -->
+<!-- ========================================= -->
 
-- Learn concepts deeply rather than memorizing implementations.
-- Build practical projects to solve real-world problems.
-- Experiment, evaluate, and improve continuously.
-- Write maintainable and understandable code.
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rekant007&show_icons=true&theme=transparent&hide_border=true&title_color=0D6EFD&icon_color=0891B2"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rekant007&layout=compact&theme=transparent&hide_border=true&title_color=0D6EFD"/>
+
+</div>
 
 ---
 
-## 🤝 Connect With Me
+<!-- ========================================= -->
+<!--                CONNECT                   -->
+<!-- ========================================= -->
 
-- **GitHub:** [@rekant007](https://github.com/rekant007)
-- **LinkedIn:** [Rekant Gope](https://www.linkedin.com/in/rekantgope/)
+## 🤝 Let's Connect
 
----
+<div align="center">
 
-*Building. Learning. Improving. One project at a time.*
+<a href="https://www.linkedin.com/in/rekantgope/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/rekant007">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br><br>
+
+**Learning continuously. Building consistently.**
+
+</div>
