@@ -1,116 +1,136 @@
-<!-- ========================================= -->
-<!--             PROFILE HEADER              -->
-<!-- ========================================= -->
 
 <div align="center">
 
-# Hi, I'm Rekant Gope 👋
+<!-- HEADER -->
 
-### Aspiring AI/ML Engineer | Python Developer | Computer Vision
+<h1>REKANT GOPE</h1>
 
-**Building Intelligence Through Code.**
+<h3>ASPIRING AI / ML ENGINEER</h3>
 
-Artificial Intelligence • Machine Learning • Deep Learning • Computer Vision
+<p>
+  <b>Building intelligent solutions through code, experimentation and engineering.</b>
+</p>
+
+<p>
+  Artificial Intelligence &nbsp;·&nbsp;
+  Machine Learning &nbsp;·&nbsp;
+  Computer Vision &nbsp;·&nbsp;
+  Python
+</p>
 
 <br>
 
 <a href="https://github.com/rekant007">
-  <img src="https://komarev.com/ghpvc/?username=rekant007&label=PROFILE%20VIEWS&color=0e75b6&style=flat" alt="Profile Views"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/rekantgope/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 </div>
 
----
-
-<!-- ========================================= -->
-<!--                ABOUT ME                  -->
-<!-- ========================================= -->
-
-## 👨‍💻 About Me
-
-I'm a BCA student at **Netaji Subhas University**, passionate about Artificial Intelligence, Machine Learning, and Computer Vision.
-
-- 🔭 Building practical AI/ML applications.
-- 🌱 Learning Machine Learning, Deep Learning, and Data Analysis.
-- 👁️ Interested in Computer Vision and intelligent systems.
-- 🧠 Believe in understanding concepts and learning through implementation.
-- 🎯 Working towards becoming an AI/ML Engineer.
+<br>
 
 ---
 
-<!-- ========================================= -->
-<!--             FEATURED PROJECTS             -->
-<!-- ========================================= -->
+## 01 / ABOUT ME
 
-## 🚀 Featured Projects
+I'm a BCA student at **Netaji Subhas University**, focused on building a career in Artificial Intelligence and Machine Learning.
+
+I enjoy understanding how intelligent systems work, experimenting with different technologies, and turning concepts into practical applications.
+
+My current interests include:
+
+- Machine Learning and Deep Learning
+- Computer Vision and Object Detection
+- Python-based AI applications
+- Data Analysis and Numerical Computing
+- AI-powered real-world solutions
+
+I believe in learning by building — understanding the fundamentals, implementing solutions, and improving through experimentation.
+
+---
+
+## 02 / SELECTED PROJECTS
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🔥 Firefighter PPE Detection
+<h3>01. AI Face Attendance</h3>
 
-Computer vision application focused on detecting firefighter protective equipment for safety compliance monitoring.
+<p>
+A face recognition-based attendance application integrating facial recognition, liveness detection and database management.
+</p>
 
-**Tech Stack:**
-- Python
-- Object Detection
-- Roboflow
-- React
+<p><b>Technologies</b></p>
 
-<a href="https://github.com/rekant007/fire-fight">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-0D6EFD?style=for-the-badge&logo=github&logoColor=white"/>
+<p>
+Python · YuNet · SFace · MediaPipe · Supabase
+</p>
+
+<a href="https://github.com/rekant007/Ai-face-attendance">
+  <img src="https://img.shields.io/badge/EXPLORE_PROJECT-2563EB?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-### 👤 AI Face Attendance
+<h3>02. Firefighter PPE Detection</h3>
 
-Face recognition-based attendance system integrating liveness detection and database management.
+<p>
+A computer vision project focused on detecting firefighter protective equipment to support safety compliance monitoring.
+</p>
 
-**Tech Stack:**
-- Python
-- YuNet & SFace
-- MediaPipe
-- Supabase
+<p><b>Technologies</b></p>
 
-<a href="https://github.com/rekant007/Ai-face-attendance">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-0D6EFD?style=for-the-badge&logo=github&logoColor=white"/>
+<p>
+Python · Object Detection · Roboflow · React
+</p>
+
+<a href="https://github.com/rekant007/fire-fight">
+  <img src="https://img.shields.io/badge/EXPLORE_PROJECT-2563EB?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ Elite BugFinder
+<h3>03. Elite BugFinder</h3>
 
-Cybersecurity-focused application exploring web application vulnerability detection in authorized testing environments.
+<p>
+A cybersecurity-focused application exploring web application vulnerability detection in authorized testing environments.
+</p>
 
-**Tech Stack:**
-- Java
-- Web Security
-- SQL Injection
-- XSS
+<p><b>Technologies</b></p>
+
+<p>
+Java · Web Security · SQL Injection · XSS
+</p>
 
 <a href="https://github.com/rekant007/elite-bugfinder">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-0D6EFD?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/EXPLORE_PROJECT-2563EB?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🩺 AlphaRaise
+<h3>04. AlphaRaise</h3>
 
-Health-focused application exploring technology-driven health monitoring solutions.
+<p>
+A health-focused application exploring technology-driven health monitoring solutions.
+</p>
 
-**Focus:**
-- Application Development
-- Web Technologies
+<p><b>Focus</b></p>
+
+<p>
+Application Development · Web Technologies
+</p>
 
 <a href="https://github.com/rekant007/alpharaise">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-0D6EFD?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/EXPLORE_PROJECT-2563EB?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -119,85 +139,73 @@ Health-focused application exploring technology-driven health monitoring solutio
 
 ---
 
-<!-- ========================================= -->
-<!--              TECH STACK                  -->
-<!-- ========================================= -->
-
-## 🧰 Tech Stack
+## 03 / TECHNICAL EXPERTISE
 
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,js" />
+  <img src="https://skillicons.dev/icons?i=python,java,js" alt="Programming Languages"/>
 </p>
 
 ### AI / ML & Data Science
 
 <p>
-<img src="https://skillicons.dev/icons?i=opencv" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Computer_Vision-0D6EFD?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Object_Detection-0891B2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Computer_Vision-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Object_Detection-0891B2?style=flat-square"/>
 </p>
 
 ### Tools & Platforms
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,supabase" />
-<img src="https://img.shields.io/badge/Roboflow-6706CE?style=for-the-badge"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,supabase" alt="Tools"/>
+  <img src="https://img.shields.io/badge/Roboflow-6706CE?style=flat-square"/>
 </p>
 
 ---
 
-<!-- ========================================= -->
-<!--             CURRENT LEARNING             -->
-<!-- ========================================= -->
+## 04 / CURRENT LEARNING
 
-## 📚 Currently Learning
-
-- Machine Learning Algorithms
-- Deep Learning Fundamentals
-- Data Analysis & Visualization
-- Advanced Computer Vision
-- Generative AI
+| Area | Focus |
+|:---|:---|
+| Machine Learning | Algorithms and model development |
+| Deep Learning | Neural networks and fundamentals |
+| Data Science | NumPy, Pandas and data analysis |
+| Computer Vision | Image processing and object detection |
+| Generative AI | Understanding modern AI systems |
 
 ---
 
-<!-- ========================================= -->
-<!--               GITHUB STATS               -->
-<!-- ========================================= -->
-
-## 📊 GitHub Statistics
+## 05 / GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rekant007&show_icons=true&theme=transparent&hide_border=true&title_color=0D6EFD&icon_color=0891B2"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=rekant007&show_icons=true&hide_border=true&theme=default&title_color=2563EB&icon_color=0891B2&text_color=334155&bg_color=FFFFFF" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rekant007&layout=compact&theme=transparent&hide_border=true&title_color=0D6EFD"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rekant007&layout=compact&hide_border=true&theme=default&title_color=2563EB&text_color=334155&bg_color=FFFFFF" alt="Top Languages"/>
 
 </div>
 
 ---
 
-<!-- ========================================= -->
-<!--                CONNECT                   -->
-<!-- ========================================= -->
-
-## 🤝 Let's Connect
+## 06 / CONNECT
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/rekantgope/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<p>
+  <a href="https://www.linkedin.com/in/rekantgope/">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/rekant007">
+    <img src="https://img.shields.io/badge/GitHub-Follow_My_Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
-<a href="https://github.com/rekant007">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<br>
 
-<br><br>
+<b>LEARN WITH PURPOSE. BUILD WITH INTENT. IMPROVE EVERY DAY.</b>
 
-**Learning continuously. Building consistently.**
+<p><sub>REKANT GOPE · AI / ML ENGINEERING</sub></p>
 
 </div>
